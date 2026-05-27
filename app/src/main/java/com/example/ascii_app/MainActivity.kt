@@ -19,7 +19,18 @@ class MainActivity : AppCompatActivity() {
         val rows = 7
 
         //while loop to create pattern
-        
+        while ( i <= rows){
+            var j = 1
+            while (j <= i){
+                asciiArt +="*"
+                j++
+            }
+            asciiArt += "\n"
+            i++
+        }
+
+        //display the art
+        textview.text = asciiArt
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
